@@ -1,4 +1,9 @@
-### VectorQuo
+<h1 align="left">
+  <picture>
+    <h1>VectorQuo</h1>
+  </picture>
+</h1>
+
 ---
 
 VectorQuo is an independent research and development initiative dedicated to high-fidelity raster-to-vector conversion through computational geometry, adaptive image processing, and machine learning.
