@@ -4,8 +4,6 @@
   </picture>
 </h1>
 
----
-
 VectorQuo is an independent research and development initiative dedicated to high-fidelity raster-to-vector conversion through computational geometry, adaptive image processing, and machine learning.
 
 Established in November 2026 by Sen, VectorQuo explores computational approaches to image vectorization, with an emphasis on visual fidelity, geometric accuracy, and computational efficiency.
